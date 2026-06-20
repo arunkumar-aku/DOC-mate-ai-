@@ -1,0 +1,11 @@
+{
+  "name": "DocMate AI",
+  "description": "Secure digital document companion to store, organize, and guide families through vital paperwork.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
